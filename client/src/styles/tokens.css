@@ -1,0 +1,48 @@
+:root {
+  /* 60% Primary Neutral Surfaces (Soft Ivory) */
+  --bg-primary: #F5F6F4;
+  --bg-elevated: #FAFBF9;
+  --bg-subtle: #EFF1EE;
+
+  /* 30% Secondary Tinted Surfaces */
+  --bg-secondary: #E9EDF2;
+  --surface-muted-blue: #DCE4EF;
+  --surface-slate-tint: #E2E7EE;
+
+  /* Typography & Ink (Deep Blue-Tinted Slate, never pure black) */
+  --text-primary: #19283B;
+  --text-secondary: #3C4D63;
+  --text-muted: #5A6B82;
+  --text-on-accent: #F7F9FC;
+
+  /* 10% Primary Accent (HSB-shifted variants) */
+  --accent-primary: #315FE8;
+  --accent-hover: #254EC9;
+  --accent-active: #1D3FA8;
+  --accent-soft: #E5ECFC;
+
+  /* Accessible Semantic Colours (>= 4.5:1 text contrast) */
+  --status-success: #237A54;
+  --status-success-bg: #E3F2EB;
+  --status-warning: #A66A19;
+  --status-warning-bg: #F8EFE1;
+  --status-error: #B63D45;
+  --status-error-bg: #F9E6E8;
+  --status-neutral: #4D5E75;
+  --status-neutral-bg: #E7ECF2;
+
+  /* Borders & Hairlines */
+  --border-hairline: #D4DCE6;
+  --border-strong: #B8C4D4;
+
+  /* Typography Scale */
+  --font-display: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-body: 'DM Sans', system-ui, -apple-system, sans-serif;
+
+  /* Spacing & Layout */
+  --sidebar-width: 248px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --transition-fast: 150ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
