@@ -143,3 +143,6 @@ gcloud run deploy traceback-ai \
 | `POST` | `/api/recovery/:id/confirm` | Record `owner` or `finder` handover confirmation |
 | `POST` | `/api/ai/analyze` | Standalone Detective Agent multimodal analysis |
 | `POST` | `/api/demo/reset` | Reset seeded campus demo dataset |
+
+Deployed / live link
+https://traceback-ai-a4dc.onrender.com/
